@@ -1,0 +1,9 @@
+{
+    "name": "webdev2/oop-student-management",
+    "description": "Web Development II – OOP Student Management System (mini project)",
+    "type": "project",
+    "require": { "php": ">=8.1" },
+    "autoload": {
+        "psr-4": { "App\\": "src/" }
+    }
+}
